@@ -1,0 +1,11 @@
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\bin\Debug\net9.0\Domain.dll
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\bin\Debug\net9.0\Domain.pdb
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.dll
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\Domain.pdb
+D:\MyProjects\OnioneECommerceAPI\ECommerce\Domain\obj\Debug\net9.0\ref\Domain.dll

@@ -1,0 +1,160 @@
+[
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.AdminUserController",
+    "Method": "AdminUserLogin",
+    "RelativePath": "api/AdminUser/AdminUserLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminUser.AdminUserLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.AdminUserController",
+    "Method": "CreateAdminUser",
+    "RelativePath": "api/AdminUser/CreateAdminUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminUser.CreateAdminUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.AdminUserController",
+    "Method": "UpdateAdminUser",
+    "RelativePath": "api/AdminUser/UpdateAdminUser",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminUser.UpdateAdminUserByIdRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ImageController",
+    "Method": "UploadBrandLogo",
+    "RelativePath": "api/Image/UploadBrandLogo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "BrandId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "LogoFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ImageController",
+    "Method": "UploadProductImgage",
+    "RelativePath": "api/Image/UploadProductImgage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ProductId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProductImgFile",
+        "Type": "System.Collections.Generic.List\u00601[[Microsoft.AspNetCore.Http.IFormFile, Microsoft.AspNetCore.Http.Features, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ItemController",
+    "Method": "GetCategoryTree",
+    "RelativePath": "api/Item/categories/tree",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ItemController",
+    "Method": "CreateBrand",
+    "RelativePath": "api/Item/CreateBrand",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminBrand.CreateBrandRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ItemController",
+    "Method": "CreateCategory",
+    "RelativePath": "api/Item/CreateCategory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminItem.CreateCategoryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ItemController",
+    "Method": "CreateProduct",
+    "RelativePath": "api/Item/CreateProduct",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Admin.CQRS.Request.AdminProduct.CreateProductRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.AdminPanel.API.Controllers.ItemController",
+    "Method": "GetAllBrands",
+    "RelativePath": "api/Item/GetAllBrands",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

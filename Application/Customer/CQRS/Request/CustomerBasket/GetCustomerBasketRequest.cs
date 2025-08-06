@@ -1,0 +1,11 @@
+﻿
+using Application.Commons.Response;
+using Application.Customer.CQRS.Dto.CustomerBasket;
+using MediatR;
+
+namespace Application.Customer.CQRS.Request.CustomerBasket
+{
+    public class GetCustomerBasketRequest : IRequest<GenericResponse<GetCustomerBasketDto>>
+    {
+    }
+}

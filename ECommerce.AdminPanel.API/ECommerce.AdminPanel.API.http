@@ -1,0 +1,6 @@
+@ECommerce.AdminPanel.API_HostAddress = http://localhost:5114
+
+GET {{ECommerce.AdminPanel.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

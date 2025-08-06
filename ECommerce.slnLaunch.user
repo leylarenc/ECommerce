@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ECommerce.AdminPanel.API\\ECommerce.AdminPanel.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ECommerce.Customer.API\\ECommerce.Customer.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

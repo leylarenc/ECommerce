@@ -1,0 +1,265 @@
+[
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.BasketController",
+    "Method": "AddToBasket",
+    "RelativePath": "api/Basket/AddToBasket",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Customer.CQRS.Request.CustomerBasket.AddToBasketRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.BasketController",
+    "Method": "GetCustomerBasket",
+    "RelativePath": "api/Basket/GetCustomerBasket",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.BasketController",
+    "Method": "RemoveProductBasket",
+    "RelativePath": "api/Basket/RemoveProductBasket",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.BasketController",
+    "Method": "UpdateBasket",
+    "RelativePath": "api/Basket/UpdateBasket",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "select",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "CreateCustomerUser",
+    "RelativePath": "api/CustomerUser/CreateCustomerUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Customer.CQRS.Request.CustomerUser.CreateCustomeruserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "CustomerUserLogin",
+    "RelativePath": "api/CustomerUser/CustomerUserLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Customer.CQRS.Request.CustomerUser.CustomerUserLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "DeleteCustomerUser",
+    "RelativePath": "api/CustomerUser/DeleteCustomerUser/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "GetAllCustomerUser",
+    "RelativePath": "api/CustomerUser/GetAllCustomerUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "GetCustomerUser",
+    "RelativePath": "api/CustomerUser/GetCustomerUser/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.CustomerUserController",
+    "Method": "UpdateCustomerUser",
+    "RelativePath": "api/CustomerUser/UpdateCustomerUser",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Customer.CQRS.Request.CustomerUser.UpdateCustomerUserByIdRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.RegionController",
+    "Method": "CreateCustomerUserAddress",
+    "RelativePath": "api/Region/CreateCustomerUserAddress",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Application.Customer.CQRS.Request.CustomerAddress.CreateCustomerUserAddressRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.RegionController",
+    "Method": "GetAllCities",
+    "RelativePath": "api/Region/GetAllCities",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.RegionController",
+    "Method": "GetAllCustomerUserAddress",
+    "RelativePath": "api/Region/GetAllCustomerUserAddress",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.RegionController",
+    "Method": "GetCityTowns",
+    "RelativePath": "api/Region/GetCityTowns/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.SearchController",
+    "Method": "GetImage",
+    "RelativePath": "api/Search/GetImage/{imageName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "imageName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.SearchController",
+    "Method": "GetProductSearch",
+    "RelativePath": "api/Search/GetProductSearch",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECommerce.Customer.API.Controllers.SearchController",
+    "Method": "GetSmartSearch",
+    "RelativePath": "api/Search/GetSmartSearch/{search}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
